@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f3e9">
+  <title>NorthLex</title>
+  <link rel="stylesheet" href="./app.css">
+  <script type="module" src="./main.mjs"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-content">
+      <button class="brand" type="button" data-action="home" aria-label="NorthLex 首页">
+        <span class="brand-mark" aria-hidden="true"></span><span>NorthLex</span>
+      </button>
+      <nav class="nav" aria-label="主导航">
+        <button type="button" data-action="home" aria-current="page">学习</button>
+        <button type="button" data-action="library">词包</button>
+        <button type="button" data-action="saved">生词本</button>
+      </nav>
+    </div>
+  </header>
+  <main id="app" class="app-content" aria-busy="true">
+    <p class="loading">正在打开词卡…</p>
+  </main>
+  <p id="announcement" class="notice" role="status" hidden></p>
+  <input id="pack-file" type="file" accept=".json,application/json" hidden>
+</body>
+</html>
