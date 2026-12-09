@@ -1,9 +1,9 @@
 # NorthLex
 
-NorthLex 是我做给自己用的安卓英语背词工具。可以离线背四、六级词汇，想学多少就学多少。
+NorthLex 是一款安卓离线英语背词工具。可以导入自己整理的词包，按自己的节奏学习和复习。应用内也提供六级词汇和常用词词包。
 
 - [下载 Android APK](https://github.com/NorthCape3179/NorthLex/releases/latest)
-- [观看软件介绍](https://github.com/NorthCape3179/NorthLex/releases/latest/download/NorthLex-Intro.mp4)
+- [观看软件介绍](https://github.com/NorthCape3179/NorthLex/releases/latest/download/NorthLex-Intro-General.mp4)
 - [下载示例词包](examples/northlex-sample.json)
 
 ## 怎么用
